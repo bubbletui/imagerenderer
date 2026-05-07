@@ -1,4 +1,4 @@
-module github.com/btwiuse/image-renderer
+module github.com/btwiuse/imagerenderer
 
 go 1.25.1
 

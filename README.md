@@ -5,7 +5,7 @@ This directory is a standalone Go module for the reusable terminal image renderi
 Module path:
 
 ```text
-github.com/btwiuse/image-renderer
+github.com/btwiuse/imagerenderer
 ```
 
 ## Included Content
@@ -93,14 +93,14 @@ This module and its example follow the Bubble Tea v2 migration guide:
 ## Run the Example
 
 ```bash
-cd /home/runner/work/image-renderer
+cd /home/runner/work/imagerenderer
 go run ./examples/minimal
 ```
 
 ## Validate the Module
 
 ```bash
-cd /home/runner/work/image-renderer
+cd /home/runner/work/imagerenderer
 go test ./...
-go build -o /tmp/image-renderer-minimal ./examples/minimal
+go build -o /tmp/imagerenderer-minimal ./examples/minimal
 ```

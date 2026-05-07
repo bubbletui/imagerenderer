@@ -9,7 +9,7 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 	"charm.land/lipgloss/v2"
-	imagerenderer "github.com/btwiuse/image-renderer"
+	imagerenderer "github.com/btwiuse/imagerenderer"
 )
 
 const demoTaskID = "demo-image"
@@ -90,7 +90,7 @@ func createDemoImage() (string, error) {
 		}
 	}
 
-	f, err := os.CreateTemp("", "kindria-image-renderer-v2-*.png")
+	f, err := os.CreateTemp("", "kindria-imagerenderer-v2-*.png")
 	if err != nil {
 		return "", err
 	}
